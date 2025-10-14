@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "lexend", sans-serif;
+}
+
+header {
+    background-image: url(./img/banner.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    & nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 16px 92px;
+        align-items: center;
+
+        & .navbar {
+            gap: 40px;
+            display: flex;
+
+            & a {
+                color: #efefefb8;
+
+
+            }
+
+            & .active {
+                color: #fff;
+
+            }
+        }
+
+        & .btns {
+            display: flex;
+            gap: 26px;
+
+            & a {
+                background-color: #3b44f6;
+                padding: 11px 17.5px;
+                border-radius: 8px;
+                color: #fff;
+                border: 1px solid transparent;
+            }
+
+            & a:last-child {
+                background-color: transparent;
+                border: 1px solid #fff;
+            }
+        }
+
+    }
+
+    & .hero {
+        height: calc(100vh - 62px);
+        gap: 64px;
+        flex-direction: column;
+        display: flex;
+        padding: 95px;
+        color: #fff;
+
+        & .content {
+            & h1 {
+                font-size: 48px;
+                margin-bottom: 26px;
+            }
+
+            & p {
+                width: 417px;
+                font-size: 24px;
+            }
+        }
+
+        & a {
+            background-color: #3b44f6;
+            color: #fff;
+            padding: 16px 32px;
+            border-radius: 8px;
+            text-align: center;
+            width: 162px;
+        }
+    }
+
+}
+
+main {
+    #why-us {
+        padding: 70px 95px;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+        align-items: center;
+
+        & .title {
+            text-align: center;
+
+            & h2 {
+                color: #181818;
+                font-size: 30px;
+                margin-bottom: 16px;
+            }
+
+            & p {
+                color: #323232;
+                width: 473px;
+                font-size: 18px;
+            }
+        }
+
+        & .cards {
+            display: flex;
+            justify-content: space-between;
+            gap: 83px;
+            align-items: center;
+
+            & .card {
+                width: 250px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 21px;
+
+                & p {
+                    text-align: center;
+                    width: 202px;
+                }
+            }
+        }
+    }
+
+    #games-genre {
+        padding: 40px 92px;
+
+        & .title {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 24px;
+            
+
+        }
+
+
+        & .cards {
+            display: flex;
+            justify-content: space-between;
+            color: #fff;
+            font-size: 20px;
+            gap: 16px;
+
+            .card{
+
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 8px;
+                width: 169px;
+                height: 169px;
+                background-repeat: no-repeat;
+            }
+            
+            & .card1 {
+                background-image: url(./img/carrosel1.svg);
+
+
+            }
+
+            & .card2 {
+                
+                background-image: url(./img/carrossel2.svg);
+            }
+
+            & .card3 {
+                
+                background-image: url(./img/carrossel3.svg);
+            }
+
+            & .card4 {
+             
+                background-image: url(./img/carrossel4.svg);
+            }
+
+            & .card5 {
+               
+                background-image: url(./img/carrossel5.svg);
+            }
+
+            & .card6 {
+              
+                background-image: url(./img/carrossel6.svg);
+            }
+
+        }
+
+    }
+}
